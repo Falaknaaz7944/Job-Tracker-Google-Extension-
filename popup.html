@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Job Tracker</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #f9f9f9;
+      padding: 14px;
+      width: 280px;
+    }
+
+    h3 {
+      margin: 0 0 10px;
+      text-align: center;
+      font-size: 16px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 8px;
+      border-radius: 6px;
+      border: 1px solid #ddd;
+      font-size: 13px;
+    }
+
+    button {
+      width: 100%;
+      padding: 8px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    #save {
+      background: #000;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    #openSheet {
+      background: #eaeaea;
+      color: #000;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+  <h3>Job Application</h3>
+
+  <input id="company" placeholder="Company" />
+  <input id="role" placeholder="Job Role" />
+
+  <select id="platform">
+    <option>LinkedIn</option>
+    <option>Naukri</option>
+    <option>Indeed</option>
+    <option>Others</option>
+  </select>
+  <input id="link" placeholder="Job Link" />
+
+  <button id="save">Save Application</button>
+  <button id="openSheet">Open Sheet</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>

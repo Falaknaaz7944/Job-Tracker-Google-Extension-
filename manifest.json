@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Tracker",
+  "version": "1.0",
+  "description": "Save job applications directly to Google Sheets",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": []
+}
